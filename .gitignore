@@ -1,0 +1,43 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# IDE / OS / local tooling
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+.agents/
+tmp_app_stdout.txt
+tmp_app_stderr.txt
+
+# Local research / bootstrap workspaces
+.tmp/
+vendor/
+pretrained_models/
+outputs/
+
+# Local-only assets
+assets/voices/*
+!assets/voices/.gitkeep
+
+# Runtime audio outputs (keep folders)
+data/recordings/*
+!data/recordings/.gitkeep
+data/outputs/*
+!data/outputs/.gitkeep
+data/references/*
+!data/references/.gitkeep
